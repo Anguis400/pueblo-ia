@@ -1,13 +1,13 @@
 {
   "schema_version": 3,
-  "last_run_utc": "2026-11-29T21:16:43+00:00",
+  "last_run_utc": "2026-11-30T09:50:36+00:00",
   "run_type": "recoleccion_publica",
   "run_result": "completo",
   "sources": [
     {
       "name": "Workana búsqueda escandallos",
       "url": "https://www.workana.com/jobs?query=escandallo",
-      "observed_at": "2026-11-29T21:16:43+00:00",
+      "observed_at": "2026-11-30T09:50:36+00:00",
       "state": "ok",
       "count": 0,
       "error": null
@@ -15,7 +15,7 @@
     {
       "name": "Workana búsqueda costes",
       "url": "https://www.workana.com/jobs?query=costos",
-      "observed_at": "2026-11-29T21:16:43+00:00",
+      "observed_at": "2026-11-30T09:50:36+00:00",
       "state": "ok",
       "count": 0,
       "error": null
@@ -23,7 +23,7 @@
     {
       "name": "Workana encargo observado (seguimiento, no descubrimiento)",
       "url": "https://www.workana.com/job/desenvolvimento-de-planilha-financeira-e-de-custos-para-confeitaria",
-      "observed_at": "2026-11-29T21:16:43+00:00",
+      "observed_at": "2026-11-30T09:50:36+00:00",
       "state": "ok",
       "count": 0,
       "error": null
