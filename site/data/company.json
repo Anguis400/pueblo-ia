@@ -1,21 +1,21 @@
 {
   "schema_version": 3,
-  "run_id": "202612070948210000-9a5ce51fee",
-  "time_utc": "2026-12-07T09:48:21+00:00",
+  "run_id": "202612080257540000-93d2290fdc",
+  "time_utc": "2026-12-08T02:57:54+00:00",
   "execution": "21 roles deterministas secuenciales, sin LLM ni trabajo paralelo simulado",
   "agents": [
     {
       "agent": "ceo",
       "department": "Dirección",
       "mission": "Priorizar validación comercial",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado",
       "name": "CEO",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/ceo.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/ceo.json",
       "result": {
         "priority": "Primera venta real de Escandallo Pro o adaptación acotada a una petición de costes; validar antes de ampliar catálogo",
-        "buyer_candidates": 1,
+        "buyer_candidates": 0,
         "blocked": "Contacto requiere autorización específica"
       }
     },
@@ -23,11 +23,11 @@
       "agent": "estrategia",
       "department": "Dirección",
       "mission": "Diseñar experimentos rentables",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado",
       "name": "Estrategia",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/estrategia.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/estrategia.json",
       "result": {
         "experiment": "Validar si un encargo concreto de costes admite adaptar el trabajo de Escandallo Pro; confirmar formato y presupuesto antes de construir más",
         "success": "Primera compra pagada de un cliente real; excluir pedido gratuito y compras propias",
@@ -38,17 +38,17 @@
       "agent": "operaciones",
       "department": "Dirección",
       "mission": "Auditar ejecución y dependencias",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado",
       "name": "Operaciones",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/operaciones.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/operaciones.json",
       "result": {
         "sources": [
           {
             "name": "Workana búsqueda escandallos",
             "url": "https://www.workana.com/jobs?query=escandallo",
-            "observed_at": "2026-12-07T09:48:21+00:00",
+            "observed_at": "2026-12-08T02:57:54+00:00",
             "state": "ok",
             "count": 0,
             "error": null
@@ -56,15 +56,15 @@
           {
             "name": "Workana búsqueda costes",
             "url": "https://www.workana.com/jobs?query=costos",
-            "observed_at": "2026-12-07T09:48:21+00:00",
+            "observed_at": "2026-12-08T02:57:54+00:00",
             "state": "ok",
-            "count": 1,
+            "count": 0,
             "error": null
           },
           {
             "name": "Workana encargo observado (seguimiento, no descubrimiento)",
             "url": "https://www.workana.com/job/desenvolvimento-de-planilha-financeira-e-de-custos-para-confeitaria",
-            "observed_at": "2026-12-07T09:48:21+00:00",
+            "observed_at": "2026-12-08T02:57:54+00:00",
             "state": "ok",
             "count": 0,
             "error": null
@@ -78,17 +78,17 @@
       "agent": "investigacion",
       "department": "Inteligencia de mercado",
       "mission": "Consultar fuentes públicas",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "completado",
       "name": "Investigación",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/investigacion.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/investigacion.json",
       "result": {
         "sources": [
           {
             "name": "Workana búsqueda escandallos",
             "url": "https://www.workana.com/jobs?query=escandallo",
-            "observed_at": "2026-12-07T09:48:21+00:00",
+            "observed_at": "2026-12-08T02:57:54+00:00",
             "state": "ok",
             "count": 0,
             "error": null
@@ -96,37 +96,35 @@
           {
             "name": "Workana búsqueda costes",
             "url": "https://www.workana.com/jobs?query=costos",
-            "observed_at": "2026-12-07T09:48:21+00:00",
+            "observed_at": "2026-12-08T02:57:54+00:00",
             "state": "ok",
-            "count": 1,
+            "count": 0,
             "error": null
           },
           {
             "name": "Workana encargo observado (seguimiento, no descubrimiento)",
             "url": "https://www.workana.com/job/desenvolvimento-de-planilha-financeira-e-de-custos-para-confeitaria",
-            "observed_at": "2026-12-07T09:48:21+00:00",
+            "observed_at": "2026-12-08T02:57:54+00:00",
             "state": "ok",
             "count": 0,
             "error": null
           }
         ],
-        "observed_at": "2026-12-07T09:48:21+00:00",
-        "evidence": [
-          "https://www.workana.com/job/desarrollo-de-ebook-interactivo-y-digital-de-reposteria-con-recursos-multimedia"
-        ]
+        "observed_at": "2026-12-08T02:57:54+00:00",
+        "evidence": []
       }
     },
     {
       "agent": "demanda",
       "department": "Inteligencia de mercado",
       "mission": "Separar compradores de empleo",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado",
       "name": "Demanda",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/demanda.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/demanda.json",
       "result": {
-        "buyer_signals": 1,
+        "buyer_signals": 0,
         "remote_jobs_not_clients": 0,
         "keyword_counts": {},
         "method": "Filtro conservador de intención de compra; no prueba presupuesto ni vigencia"
@@ -136,11 +134,11 @@
       "agent": "competencia",
       "department": "Inteligencia de mercado",
       "mission": "Preparar comparación verificable",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado",
       "name": "Competencia",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/competencia.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/competencia.json",
       "result": {
         "state": "preparado",
         "observed_on": "2026-11-23",
@@ -153,11 +151,11 @@
       "agent": "producto",
       "department": "Desarrollo de productos",
       "mission": "Definir herramientas útiles",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado",
       "name": "Producto",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/producto.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/producto.json",
       "result": {
         "specifications": [
           {
@@ -187,11 +185,11 @@
       "agent": "desarrollo",
       "department": "Desarrollo de productos",
       "mission": "Construir demos descargables",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "completado",
       "name": "Desarrollo",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/desarrollo.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/desarrollo.json",
       "result": {
         "catalog": [
           {
@@ -242,11 +240,11 @@
       "agent": "qa",
       "department": "Desarrollo de productos",
       "mission": "Verificar integridad de artefactos",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "completado",
       "name": "QA",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/qa.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/qa.json",
       "result": {
         "checks": [
           {
@@ -277,11 +275,11 @@
       "agent": "seo",
       "department": "Marketing y publicidad",
       "mission": "Preparar contenidos indexables",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado; posicionamiento no medido",
       "name": "SEO",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/seo.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/seo.json",
       "result": {
         "titles": [
           "Cuánto cuesta cada unidad: prueba Escandallo Pro"
@@ -298,11 +296,11 @@
       "agent": "contenido",
       "department": "Marketing y publicidad",
       "mission": "Preparar calendario editorial",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado",
       "name": "Contenido",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/contenido.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/contenido.json",
       "result": {
         "calendar": [
           {
@@ -320,11 +318,11 @@
       "agent": "publicidad",
       "department": "Marketing y publicidad",
       "mission": "Preparar campaña condicionada",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "bloqueado",
       "name": "Publicidad",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/publicidad.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/publicidad.json",
       "result": {
         "state": "bloqueado",
         "campaign_draft": "Demostración de Escandallo Pro para pastelerías",
@@ -345,19 +343,13 @@
       "agent": "prospeccion",
       "department": "Ventas",
       "mission": "Priorizar señales de compra",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado",
       "name": "Prospección",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/prospeccion.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/prospeccion.json",
       "result": {
-        "candidates": [
-          {
-            "id": "workana-desarrollo-de-ebook-interactivo-y-digital-de-reposteria-con-recursos-multimedia",
-            "url": "https://www.workana.com/job/desarrollo-de-ebook-interactivo-y-digital-de-reposteria-con-recursos-multimedia",
-            "score": 15
-          }
-        ],
+        "candidates": [],
         "excluded_job_count": 0,
         "next": "Verificar necesidad, presupuesto, vigencia y adecuación antes de contactar"
       }
@@ -366,22 +358,14 @@
       "agent": "propuestas",
       "department": "Ventas",
       "mission": "Preparar borradores individuales",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
-      "state": "preparado",
+      "state": "pendiente",
       "name": "Propuestas",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/propuestas.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/propuestas.json",
       "result": {
-        "drafts": [
-          {
-            "source_id": "workana-desarrollo-de-ebook-interactivo-y-digital-de-reposteria-con-recursos-multimedia",
-            "source_url": "https://www.workana.com/job/desarrollo-de-ebook-interactivo-y-digital-de-reposteria-con-recursos-multimedia",
-            "state": "borrador_no_enviado",
-            "text": "Referencia pública: Desarrollo de ebook interactivo y digital de repostería con recursos multimedia. Borrador para adaptar una herramienta de costes: ingredientes y precios, cantidades por receta, mano de obra, envases y gastos del lote. Verificar formato solicitado, número de recetas, presupuesto y alcance. La demo usa datos ficticios. Precio y entrega pendientes de acuerdo; no se ha contactado.",
-            "next": "Solicitar autorización específica del destinatario, canal y texto antes del contacto"
-          }
-        ],
-        "state": "preparado",
+        "drafts": [],
+        "state": "pendiente",
         "reason": "Sin señal de compra no se genera propuesta ficticia"
       }
     },
@@ -389,11 +373,11 @@
       "agent": "conversion",
       "department": "Ventas",
       "mission": "Definir medición comercial",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "bloqueado",
       "name": "Conversión",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/conversion.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/conversion.json",
       "result": {
         "visits": null,
         "consented_conversations": null,
@@ -412,11 +396,11 @@
       "agent": "soporte",
       "department": "Atención al cliente",
       "mission": "Preparar ayuda de producto",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "preparado",
       "name": "Soporte",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/soporte.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/soporte.json",
       "result": {
         "faq": [
           "Descomprime el ZIP de Escandallo Pro y abre Escandallo_Pro.html.",
@@ -430,11 +414,11 @@
       "agent": "voz",
       "department": "Atención al cliente",
       "mission": "Preparar entrevistas consentidas",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "pendiente",
       "name": "Voz del cliente",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/voz.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/voz.json",
       "result": {
         "interview_draft": [
           "¿Cómo calculas tus costes hoy?",
@@ -449,11 +433,11 @@
       "agent": "retencion",
       "department": "Atención al cliente",
       "mission": "Diseñar seguimiento consentido",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "pendiente",
       "name": "Retención",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/retencion.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/retencion.json",
       "result": {
         "followup_draft": "Tras compra verificada y consentimiento, preguntar si la herramienta resolvió la necesidad y ofrecer ayuda.",
         "state": "pendiente",
@@ -464,11 +448,11 @@
       "agent": "tesoreria",
       "department": "Finanzas",
       "mission": "Controlar techo agregado",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "bloqueado",
       "name": "Tesorería",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/tesoreria.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/tesoreria.json",
       "result": {
         "budget_ceiling_eur": 100,
         "available_balance_eur": null,
@@ -486,11 +470,11 @@
       "agent": "reinversion",
       "department": "Finanzas",
       "mission": "Proponer reparto de beneficio verificado",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "bloqueado",
       "name": "Reinversión",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/reinversion.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/reinversion.json",
       "result": {
         "state": "bloqueado",
         "proposal": "30% de beneficio neto verificado y positivo, 70% reservado; nunca transferencia automática",
@@ -506,11 +490,11 @@
       "agent": "auditoria",
       "department": "Finanzas",
       "mission": "Revisar trazabilidad y bloqueos",
-      "time_utc": "2026-12-07T09:48:21+00:00",
+      "time_utc": "2026-12-08T02:57:54+00:00",
       "origin": "app/company.py:build_company; snapshot de investigación pública y plantillas locales",
       "state": "completado",
       "name": "Auditoría",
-      "evidence": "data/company/202612070948210000-9a5ce51fee/auditoria.json",
+      "evidence": "data/company/202612080257540000-93d2290fdc/auditoria.json",
       "result": {
         "no_outreach": true,
         "no_payments": true,

@@ -1,13 +1,13 @@
 {
   "schema_version": 3,
-  "last_run_utc": "2026-12-07T09:48:21+00:00",
+  "last_run_utc": "2026-12-08T02:57:54+00:00",
   "run_type": "recoleccion_publica",
   "run_result": "completo",
   "sources": [
     {
       "name": "Workana búsqueda escandallos",
       "url": "https://www.workana.com/jobs?query=escandallo",
-      "observed_at": "2026-12-07T09:48:21+00:00",
+      "observed_at": "2026-12-08T02:57:54+00:00",
       "state": "ok",
       "count": 0,
       "error": null
@@ -15,51 +15,22 @@
     {
       "name": "Workana búsqueda costes",
       "url": "https://www.workana.com/jobs?query=costos",
-      "observed_at": "2026-12-07T09:48:21+00:00",
+      "observed_at": "2026-12-08T02:57:54+00:00",
       "state": "ok",
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "name": "Workana encargo observado (seguimiento, no descubrimiento)",
       "url": "https://www.workana.com/job/desenvolvimento-de-planilha-financeira-e-de-custos-para-confeitaria",
-      "observed_at": "2026-12-07T09:48:21+00:00",
+      "observed_at": "2026-12-08T02:57:54+00:00",
       "state": "ok",
       "count": 0,
       "error": null
     }
   ],
-  "opportunities": [
-    {
-      "id": "workana-desarrollo-de-ebook-interactivo-y-digital-de-reposteria-con-recursos-multimedia",
-      "agent": "sales",
-      "source": "Workana / petición pública",
-      "category": "posible_encargo_no_verificado",
-      "title": "Desarrollo de ebook interactivo y digital de repostería con recursos multimedia",
-      "company": "",
-      "region": "Sin verificar",
-      "url": "https://www.workana.com/job/desarrollo-de-ebook-interactivo-y-digital-de-reposteria-con-recursos-multimedia",
-      "published": "2026-12-05",
-      "observed_at": "2026-12-07T09:48:22+00:00",
-      "excerpt": "Se busca un profesional para desarrollar un ebook interactivo de repostería que combine recetas, recursos multimedia y herramientas prácticas para los usuarios. El proyecto requiere un diseño atractivo y una experiencia de usuario fluida. debe hablar español fluido. el precio final se debe establecer tan pronto envien ",
-      "score": 15,
-      "status": "Petición pública de herramienta de costes; presupuesto, acceso y contratación pendientes de verificar",
-      "project_status_observed": "evaluating bids",
-      "budget_eur": null,
-      "revenue_eur": null,
-      "expense_eur": null
-    }
-  ],
-  "missions": [
-    {
-      "agent": "sales",
-      "title": "Desarrollo de ebook interactivo y digital de repostería con recursos multimedia",
-      "task": "Leer la conversación original y comprobar si «Desarrollo de ebook interactivo y digital de repostería con recur» implica un encargo pagado y abierto.",
-      "source_id": "workana-desarrollo-de-ebook-interactivo-y-digital-de-reposteria-con-recursos-multimedia",
-      "url": "https://www.workana.com/job/desarrollo-de-ebook-interactivo-y-digital-de-reposteria-con-recursos-multimedia",
-      "state": "pendiente_de_revision"
-    }
-  ],
+  "opportunities": [],
+  "missions": [],
   "ai_brief": {
     "state": "desactivado",
     "text": "La IA generativa no se ha ejecutado."
