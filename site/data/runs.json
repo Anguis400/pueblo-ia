@@ -2042,5 +2042,38 @@
     "lead_count": 0,
     "ai_state": "desactivado",
     "company_report": "data/company/202612110004400000-6e7b841fa8/report.json"
+  },
+  {
+    "time_utc": "2026-12-11T16:21:51+00:00",
+    "result": "completo",
+    "sources": [
+      {
+        "name": "Workana búsqueda escandallos",
+        "url": "https://www.workana.com/jobs?query=escandallo",
+        "observed_at": "2026-12-11T16:21:51+00:00",
+        "state": "ok",
+        "count": 0,
+        "error": null
+      },
+      {
+        "name": "Workana búsqueda costes",
+        "url": "https://www.workana.com/jobs?query=costos",
+        "observed_at": "2026-12-11T16:21:51+00:00",
+        "state": "ok",
+        "count": 0,
+        "error": null
+      },
+      {
+        "name": "Workana encargo observado (seguimiento, no descubrimiento)",
+        "url": "https://www.workana.com/job/desenvolvimento-de-planilha-financeira-e-de-custos-para-confeitaria",
+        "observed_at": "2026-12-11T16:21:51+00:00",
+        "state": "ok",
+        "count": 0,
+        "error": null
+      }
+    ],
+    "lead_count": 0,
+    "ai_state": "desactivado",
+    "company_report": "data/company/202612111621510000-7797357ab3/report.json"
   }
 ]
