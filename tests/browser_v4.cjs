@@ -244,6 +244,29 @@ const TYPES = {
       assert.ok((await page.locator("#gross").innerText()).includes("5,50"));
       for (const href of await page.locator("a[href]").evaluateAll(nodes => nodes.map(n => n.href)))
         assert.equal(href, "https://payhip.com/b/IiVct");
+      assert.match(await page.locator("#actual").innerText(), /^50\s*%$/);
+      await page.locator("#today").fill("1.10");
+      assert.match(await page.locator("#diagnosis").innerText(), /faltan 1,00/);
+      await page.locator("#today").fill("2.20");
+      assert.match(await page.locator("#diagnosis").innerText(), /cubres justo/);
+      await page.locator("#today").fill("0");
+      assert.equal(await page.locator("#actual").innerText(), "—");
+      await page.locator("#today").fill("");
+      assert.match(await page.locator("#gross").innerText(), /5,50/);
+      await page.locator('[data-example="tarta"]').click();
+      assert.equal(await page.locator("#units").inputValue(), "1");
+      assert.match(await page.locator("#gross").innerText(), /44,00/);
+      await page.locator('[data-example="galletas"]').click();
+      assert.match(await page.locator("#unit").innerText(), /0,75/);
+      assert.match(await page.locator("#gross").innerText(), /1,65/);
+      if (width <= 390) {
+        await page.locator("#jump").click();
+        assert.equal(await page.evaluate(() => document.activeElement.id), "result");
+      }
+      await page.locator('button[type="reset"]').click();
+      assert.equal(await page.locator("#today").inputValue(), "4.4");
+      assert.match(await page.locator("#actual").innerText(), /^50\s*%$/);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false);
       await page.locator("#units").fill("6");
       assert.ok((await page.locator("#unit").innerText()).includes("4,00"));
       await page.locator("#units").fill("0");
