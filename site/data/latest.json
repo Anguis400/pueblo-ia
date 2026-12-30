@@ -1,13 +1,13 @@
 {
   "schema_version": 3,
-  "last_run_utc": "2026-12-30T07:52:44+00:00",
+  "last_run_utc": "2026-12-30T20:13:02+00:00",
   "run_type": "recoleccion_publica",
   "run_result": "completo",
   "sources": [
     {
       "name": "Workana búsqueda escandallos",
       "url": "https://www.workana.com/jobs?query=escandallo",
-      "observed_at": "2026-12-30T07:52:44+00:00",
+      "observed_at": "2026-12-30T20:13:02+00:00",
       "state": "ok",
       "count": 0,
       "error": null
@@ -15,7 +15,7 @@
     {
       "name": "Workana búsqueda costes",
       "url": "https://www.workana.com/jobs?query=costos",
-      "observed_at": "2026-12-30T07:52:44+00:00",
+      "observed_at": "2026-12-30T20:13:02+00:00",
       "state": "ok",
       "count": 1,
       "error": null
@@ -23,7 +23,7 @@
     {
       "name": "Workana encargo observado (seguimiento, no descubrimiento)",
       "url": "https://www.workana.com/job/desenvolvimento-de-planilha-financeira-e-de-custos-para-confeitaria",
-      "observed_at": "2026-12-30T07:52:44+00:00",
+      "observed_at": "2026-12-30T20:13:02+00:00",
       "state": "ok",
       "count": 0,
       "error": null
@@ -40,7 +40,7 @@
       "region": "Sin verificar",
       "url": "https://www.workana.com/job/computo-metrico-y-presupuesto-de-obra-para-local-comercial-gastronomico",
       "published": "2026-12-29",
-      "observed_at": "2026-12-30T07:52:45+00:00",
+      "observed_at": "2026-12-30T20:13:03+00:00",
       "excerpt": "Buscamos un profesional con sólida experiencia en cómputos métricos, presupuestos y análisis de costos de obra para trabajar en el desarrollo de un proyecto de local comercial destinado a panadería y cafetería con sector de elaboración propia. Principales responsabilidades y tareas a realizar: - Interpretación integral",
       "score": 15,
       "status": "Petición pública de herramienta de costes; presupuesto, acceso y contratación pendientes de verificar",
