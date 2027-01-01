@@ -1,13 +1,13 @@
 {
   "schema_version": 3,
-  "last_run_utc": "2026-12-31T20:30:33+00:00",
+  "last_run_utc": "2027-01-01T08:11:34+00:00",
   "run_type": "recoleccion_publica",
   "run_result": "completo",
   "sources": [
     {
       "name": "Workana búsqueda escandallos",
       "url": "https://www.workana.com/jobs?query=escandallo",
-      "observed_at": "2026-12-31T20:30:33+00:00",
+      "observed_at": "2027-01-01T08:11:34+00:00",
       "state": "ok",
       "count": 0,
       "error": null
@@ -15,51 +15,22 @@
     {
       "name": "Workana búsqueda costes",
       "url": "https://www.workana.com/jobs?query=costos",
-      "observed_at": "2026-12-31T20:30:33+00:00",
+      "observed_at": "2027-01-01T08:11:34+00:00",
       "state": "ok",
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "name": "Workana encargo observado (seguimiento, no descubrimiento)",
       "url": "https://www.workana.com/job/desenvolvimento-de-planilha-financeira-e-de-custos-para-confeitaria",
-      "observed_at": "2026-12-31T20:30:33+00:00",
+      "observed_at": "2027-01-01T08:11:34+00:00",
       "state": "ok",
       "count": 0,
       "error": null
     }
   ],
-  "opportunities": [
-    {
-      "id": "workana-computo-metrico-y-presupuesto-de-obra-para-local-comercial-gastronomico",
-      "agent": "sales",
-      "source": "Workana / petición pública",
-      "category": "posible_encargo_no_verificado",
-      "title": "Cómputo métrico y presupuesto de obra para local comercial gastronómico",
-      "company": "",
-      "region": "Sin verificar",
-      "url": "https://www.workana.com/job/computo-metrico-y-presupuesto-de-obra-para-local-comercial-gastronomico",
-      "published": "2026-12-29",
-      "observed_at": "2026-12-31T20:30:34+00:00",
-      "excerpt": "Buscamos un profesional con sólida experiencia en cómputos métricos, presupuestos y análisis de costos de obra para trabajar en el desarrollo de un proyecto de local comercial destinado a panadería y cafetería con sector de elaboración propia. Principales responsabilidades y tareas a realizar: - Interpretación integral",
-      "score": 15,
-      "status": "Petición pública de herramienta de costes; presupuesto, acceso y contratación pendientes de verificar",
-      "project_status_observed": "evaluating bids",
-      "budget_eur": null,
-      "revenue_eur": null,
-      "expense_eur": null
-    }
-  ],
-  "missions": [
-    {
-      "agent": "sales",
-      "title": "Cómputo métrico y presupuesto de obra para local comercial gastronómico",
-      "task": "Leer la conversación original y comprobar si «Cómputo métrico y presupuesto de obra para local comercial gastro» implica un encargo pagado y abierto.",
-      "source_id": "workana-computo-metrico-y-presupuesto-de-obra-para-local-comercial-gastronomico",
-      "url": "https://www.workana.com/job/computo-metrico-y-presupuesto-de-obra-para-local-comercial-gastronomico",
-      "state": "pendiente_de_revision"
-    }
-  ],
+  "opportunities": [],
+  "missions": [],
   "ai_brief": {
     "state": "desactivado",
     "text": "La IA generativa no se ha ejecutado."
